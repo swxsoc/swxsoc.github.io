@@ -54,6 +54,7 @@ For more see the [SWxSOC organization page](https://github.com/swxsoc).
 * [AGU 2025 (Fall Meeting) - IN33E-0396 Enhancing SWxSOC through Open Collaboration for Multi-Mission Data Processing and Expedited Release](https://agu.confex.com/agu/agu25/meetingapp.cgi/Paper/1958604) [https://zenodo.org/records/18600838](https://zenodo.org/records/18600838)
 * [AGU 2025 (Fall Meeting) - IN33E-0400 Standardizing and validating Solar Datasets, the SOLARNET project](https://agu.confex.com/agu/agu25/meetingapp.cgi/Paper/1910471) [https://zenodo.org/records/18600752](https://zenodo.org/records/18600752)
 * [DASH 2026](https://dash.heliophysics.net) A Modular, Multi-Mission Science Data System for the Space Weather Science Operations Center [https://zenodo.org/records/23069525](https://zenodo.org/records/23069525)
+* [AGU 2026 (Fall Meeting) - SA13C-3273 SWxSOC Software: Reusable & Modular Packages for Data Processing & Analysis](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2082452) [https://zenodo.org/records/25194520](https://zenodo.org/records/25194520)
 
 # Contact Us
 For more information contact [steven.christe@nasa.gov](mailto:steven.christe@nasa.gov).
